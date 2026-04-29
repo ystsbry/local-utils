@@ -1,0 +1,2 @@
+#!/bin/bash
+dir=$(ghq list -p | fzf) && code "$dir"
